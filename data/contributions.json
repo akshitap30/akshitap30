@@ -1,6 +1,6 @@
 {
   "username": "akshitap30",
-  "fetched_at": "2026-12-29",
+  "fetched_at": "2026-12-30",
   "note": "data-level used (0-4); GitHub JS hides raw counts from static HTML",
   "daily": {
     "2025-12-28": 0,
@@ -214,6 +214,7 @@
     "2026-12-09": 15,
     "2026-12-16": 30,
     "2026-12-23": 0,
+    "2026-12-30": 6,
     "2026-01-01": 0,
     "2026-01-08": 0,
     "2026-01-15": 0,
@@ -372,8 +373,8 @@
     "2026-12-26": 0
   },
   "stats": {
-    "total_active_days": 89,
-    "current_streak": 2,
+    "total_active_days": 90,
+    "current_streak": 1,
     "longest_streak": 11,
     "best_day": {
       "date": "2026-09-13",
@@ -392,7 +393,7 @@
       "2026-09": 159,
       "2026-10": 263,
       "2026-11": 38,
-      "2026-12": 288
+      "2026-12": 294
     }
   }
 }
